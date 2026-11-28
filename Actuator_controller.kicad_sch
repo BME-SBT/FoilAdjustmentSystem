@@ -7,7 +7,7 @@
 	(title_block
 		(title "Rear Foil Actuator Controller")
 		(date "2026-11-28")
-		(rev "0.4")
+		(rev "0.5")
 		(company "BME Solar Boat Team")
 		(comment 1 "Designed by: Gábor Prill")
 	)
@@ -8006,7 +8006,7 @@
 		(uuid "21f00945-f0a3-41ab-af73-f1d0b617e429")
 	)
 	(rectangle
-		(start 156.21 107.95)
+		(start 154.94 107.95)
 		(end 284.48 165.1)
 		(stroke
 			(width 0)
@@ -8161,7 +8161,7 @@
 	)
 	(text "Connectors\n"
 		(exclude_from_sim no)
-		(at 162.306 109.982 0)
+		(at 160.782 109.982 0)
 		(effects
 			(font
 				(size 1.27 1.27)
