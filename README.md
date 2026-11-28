@@ -31,16 +31,16 @@ FoilAdjustmentSystem/
 
 ## Contributors
 
-| Name | Role | GitHub |
-|------|------|--------|
-| _Name_ | _e.g. schematic, PCB layout_ | _@username_ |
-| _Name_ | _e.g. firmware, testing_ | _@username_ |
+| Name | GitHub |
+|------|--------|
+| _Name_ | _@username_ |
+| _Name_ | _@username_ |
 
 ## Supervisor
 
-| Name | Role | GitHub |
-|------|------|--------|
-| Balázs Finaczy | Supervisor | [@Blaseus](https://github.com/Blaseus) |
+| Name | GitHub |
+|------|--------|
+| Balázs Finaczy | [@Blaseus](https://github.com/Blaseus) |
 
 ---
 
