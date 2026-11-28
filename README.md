@@ -35,7 +35,12 @@ The system is controlled by an STM32 microcontroller, which receives position co
 ```
 FoilAdjustmentSystem/
 ├── README.md
-└── ...            # KiCad project (.kicad_pro, .kicad_sch, .kicad_pcb)
+├── .gitignore
+├── Actuator_controller.kicad_pro
+├── Actuator_controller.kicad_sch
+├── Actuator_controller.kicad_pcb
+├── fp-lib-table
+└── sym-lib-table
 ```
 
 ## Usage
