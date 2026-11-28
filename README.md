@@ -41,14 +41,14 @@ FoilAdjustmentSystem/
 ## Usage
 
 - KiCad version: 10.0.8
-- Open the project: `FoilAdjustmentSystem.kicad_pro`
+- Open the project: `Actuator_controller.kicad_pro`
 - Manufacturing files: see the [Releases](../../releases) page
 
 ## Contributors
 
 | Name | GitHub |
 |------|--------|
-| Gábor Prill | _@username_ |
+| Gábor Prill | [@ThePriller](https://github.com/ThePriller)|
 | _Name_ | _@username_ |
 
 ## Supervisor
