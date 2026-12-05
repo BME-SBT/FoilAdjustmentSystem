@@ -70,3 +70,8 @@ Desktop.ini
 .history/
 *.pdf
 
+# --- Aisler DRC files ---
+aisler-2-layer-simple-drc/
+
+# --- CSV files ---
+*.csv
