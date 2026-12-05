@@ -76,9 +76,9 @@
           "width": 0.0
         },
         {
-          "gap": 0.4,
-          "via_gap": 0.7,
-          "width": 0.5
+          "gap": 0.25,
+          "via_gap": 0.25,
+          "width": 0.3
         }
       ],
       "drc_exclusions": [],
@@ -104,7 +104,7 @@
         "footprint_symbol_mismatch": "warning",
         "footprint_type_mismatch": "ignore",
         "hole_clearance": "error",
-        "hole_to_hole": "warning",
+        "hole_to_hole": "error",
         "holes_co_located": "warning",
         "invalid_outline": "error",
         "isolated_copper": "warning",
@@ -121,9 +121,9 @@
         "missing_tuning_profile": "warning",
         "net_conflict": "warning",
         "nonmirrored_text_on_back_layer": "warning",
-        "npth_inside_courtyard": "error",
+        "npth_inside_courtyard": "ignore",
         "padstack": "warning",
-        "pth_inside_courtyard": "error",
+        "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
         "silk_edge_clearance": "warning",
         "silk_over_copper": "warning",
@@ -151,22 +151,22 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_clearance": 0.15,
+        "min_connection": 0.2,
+        "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
-        "min_microvia_diameter": 0.2,
-        "min_microvia_drill": 0.1,
+        "min_hole_to_hole": 0.3,
+        "min_microvia_diameter": 0.0,
+        "min_microvia_drill": 0.0,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_thickness": 0.15,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.2,
+        "min_via_diameter": 0.7,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -219,9 +219,17 @@
       ],
       "track_widths": [
         0.0,
+        0.2,
+        0.25,
         0.3,
+        0.35,
         0.4,
-        0.5
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.8,
+        1.0
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -257,6 +265,26 @@
         {
           "diameter": 0.7,
           "drill": 0.3
+        },
+        {
+          "diameter": 0.75,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.8,
+          "drill": 0.4
+        },
+        {
+          "diameter": 0.85,
+          "drill": 0.45
+        },
+        {
+          "diameter": 0.9,
+          "drill": 0.45
+        },
+        {
+          "diameter": 1.0,
+          "drill": 0.45
         }
       ],
       "zones_allow_external_fillets": false
@@ -268,7 +296,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.5"
+      "sch_revision": "0.7"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -716,7 +744,7 @@
         "uuid": "43d931ff-4f77-406d-9f50-fde68ec5e23a"
       }
     ],
-    "used_designators": "#PWR1-88,C1-44,D1-10,F1-2,FB1,IC1-2,J1-7,JP1,L1,M1,P1,PS1,R1-17,Reset1,SW1,U1-6,Y1-2",
+    "used_designators": "#PWR1-88,C1-44,D1-10,F1-2,FB1,Fault1,IC1-2,J1-8,JP1,L1,M1,P1,PS1,Power1,R1-17,Reset1,SW1,Satus1,U1-6,Y1-2",
     "variants": []
   },
   "sheets": [
