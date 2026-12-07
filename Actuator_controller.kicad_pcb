@@ -19429,6 +19429,32 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "Rear Foil Adjustment\nSystem Controller v1\n\n"
+		(at 204.69 93.02 90)
+		(layer "F.SilkS")
+		(uuid "d92ad297-8b80-4297-b17c-e78d94fadfc6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "2026.12."
+		(at 203.09 76.92 90)
+		(layer "B.SilkS")
+		(uuid "7d3eb290-b37a-4181-a5c0-fc38f7be851e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
+	)
 	(gr_text "GND\n"
 		(at 205.66 107.33 90)
 		(layer "B.SilkS")
@@ -21440,22 +21466,6 @@
 		(uuid "467bb433-feb7-4408-b461-f007db96a2ab")
 	)
 	(segment
-		(start 191.84 88.89)
-		(end 194.56 91.61)
-		(width 1)
-		(layer "F.Cu")
-		(net "+12V")
-		(uuid "4897a381-d63c-49f0-8dc8-fd05bd3b942f")
-	)
-	(segment
-		(start 191.84 88.89)
-		(end 191.8 88.93)
-		(width 1)
-		(layer "F.Cu")
-		(net "+12V")
-		(uuid "6d0f1a4a-4a02-4695-a8f8-7bc7b36ac605")
-	)
-	(segment
 		(start 203.55 107.69)
 		(end 192.36 107.69)
 		(width 1)
@@ -21528,12 +21538,28 @@
 		(uuid "b04e2e61-4ab9-4167-a090-6e68b3b0a80c")
 	)
 	(segment
+		(start 191.88 88.93)
+		(end 194.56 91.61)
+		(width 1)
+		(layer "F.Cu")
+		(net "+12V")
+		(uuid "b96d2057-b4d6-44a3-895c-206ef8034df7")
+	)
+	(segment
 		(start 194.56 96.7325)
 		(end 190.5975 100.695)
 		(width 1)
 		(layer "F.Cu")
 		(net "+12V")
 		(uuid "dcb6fdbc-3ef0-46e4-9f90-3700fc54cd85")
+	)
+	(segment
+		(start 181.25 88.93)
+		(end 191.88 88.93)
+		(width 1)
+		(layer "F.Cu")
+		(net "+12V")
+		(uuid "dceda6ac-1508-4f99-a786-55fcb8fb5c6c")
 	)
 	(segment
 		(start 194.56 91.61)
@@ -21566,14 +21592,6 @@
 		(layer "F.Cu")
 		(net "+12V")
 		(uuid "ea65043e-0fda-4be3-a4da-ee8e52b8cf7d")
-	)
-	(segment
-		(start 191.8 88.93)
-		(end 181.25 88.93)
-		(width 1)
-		(layer "F.Cu")
-		(net "+12V")
-		(uuid "f8031543-1e44-4822-afc8-7730d782d227")
 	)
 	(segment
 		(start 204.28 101.33)
