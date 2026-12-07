@@ -9,8 +9,8 @@
 	(paper "A4")
 	(title_block
 		(title "Rear Foil Actuator Controller")
-		(date "2026-12-05")
-		(rev "0.1")
+		(date "2026-12-07")
+		(rev "0.2")
 		(company "BME Solar Boat Team")
 		(comment 1 "Designed by: Gábor Prill")
 	)
@@ -19421,6 +19421,19 @@
 		(at 149.5 77.23 0)
 		(layer "F.SilkS")
 		(uuid "b70b0cfa-c839-416b-9233-d62de08daf6f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "CAN TERM"
+		(at 119.5 87.64 90)
+		(layer "F.SilkS")
+		(uuid "30aa4dc6-0c7f-4790-9271-2d9e4508839a")
 		(effects
 			(font
 				(size 1 1)
