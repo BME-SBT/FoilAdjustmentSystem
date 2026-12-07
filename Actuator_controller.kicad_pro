@@ -627,6 +627,14 @@
       {
         "netclass": "Differential",
         "pattern": "USB_D-"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "USB_D-"
+      },
+      {
+        "netclass": "Default",
+        "pattern": "USB_D+"
       }
     ]
   },

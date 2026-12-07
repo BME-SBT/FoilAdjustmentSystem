@@ -12910,26 +12910,6 @@
 		(uuid "5aa580d5-130e-4ba2-851f-a61b168094a1")
 	)
 	(label "USB_D-"
-		(at 191.77 133.35 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "93264e4d-c806-4a6c-a9eb-fc2d3e738056")
-	)
-	(label "USB_D+"
-		(at 191.77 135.89 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a42ed02b-7e6e-4740-bc19-b1939f94d22f")
-	)
-	(label "USB_D-"
 		(at 212.09 133.35 0)
 		(effects
 			(font
