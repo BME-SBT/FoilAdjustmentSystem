@@ -23093,7 +23093,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
+		(property "Value" "100n"
 			(at 97.79 186.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25287,8 +25287,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 108.458 187.706 0)
+		(property "Value" "100n"
+			(at 107.188 187.706 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
