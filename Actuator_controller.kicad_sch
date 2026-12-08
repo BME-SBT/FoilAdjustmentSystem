@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Rear Foil Actuator Controller")
-		(date "2026-12-05")
-		(rev "0.7")
+		(date "2026-12-08")
+		(rev "0.8")
 		(company "BME Solar Boat Team")
 		(comment 1 "Designed by: Gábor Prill")
 	)
