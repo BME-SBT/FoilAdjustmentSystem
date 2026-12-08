@@ -779,7 +779,7 @@
         "uuid": "43d931ff-4f77-406d-9f50-fde68ec5e23a"
       }
     ],
-    "used_designators": "#PWR1-88,C1-44,D1-10,F1-2,FB1,Fault1,IC1-2,J1-8,JP1,L1,M1,P1,PS1,Power1,R1-17,Reset1,SW1,Satus1,U1-6,Y1-2",
+    "used_designators": "#PWR1-88,Boot1,C1-44,D1-10,F1-2,FB1,Fault1,IC1-2,J1-8,JP1,L1,M1,P1,PS1,Power1,R1-19,Reset1,SW1,Satus1,U1-6,Y1-2",
     "variants": []
   },
   "sheets": [
