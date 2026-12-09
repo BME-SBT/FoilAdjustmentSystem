@@ -23011,8 +23011,8 @@
 				)
 			)
 		)
-		(property "Value" "14p"
-			(at 25.146 76.2 90)
+		(property "Value" "33p"
+			(at 25.146 76.454 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24645,8 +24645,8 @@
 				)
 			)
 		)
-		(property "Value" "14p"
-			(at 24.892 63.246 90)
+		(property "Value" "33p"
+			(at 25.146 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

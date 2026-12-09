@@ -16387,7 +16387,7 @@
 				)
 			)
 		)
-		(property "Value" "14p"
+		(property "Value" "33p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "65757c7d-5a05-4f30-a06c-b62bef4a3f41")
@@ -17891,7 +17891,7 @@
 				)
 			)
 		)
-		(property "Value" "14p"
+		(property "Value" "33p"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "9b312742-4de8-4dda-b1f9-0a811800e56a")
