@@ -7,4 +7,5 @@
 	(lib (name "10164359-00011LF") (type "KiCad") (uri "${KICAD10_3RD_PARTY}/LIB_10164359-00011LF/10164359-00011LF/KiCad/10164359-00011LF.kicad_sym") (options "") (descr ""))
 	(lib (name "MF-R160-2") (type "KiCad") (uri "${KICAD10_3RD_PARTY}/LIB_MF-R160-2/MF-R160-2/KiCad/MF-R160-2.kicad_sym") (options "") (descr ""))
 	(lib (name "SN74LVC2G17") (type "KiCad") (uri "${KICAD10_3RD_PARTY}/ul_SN74LVC2G17DBVR/KiCADv6/2026-11-28_16-58-27.kicad_sym") (options "") (descr ""))
+	(lib (name "PTS815SJM250SMTR_LFS") (type "KiCad") (uri "${KICAD10_3RD_PARTY}/LIB_PTS815SJM250SMTR_LFS/PTS815SJM250SMTR_LFS/KiCad/PTS815SJM250SMTR_LFS.kicad_sym") (options "") (descr ""))
 )
